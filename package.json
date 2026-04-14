@@ -1,0 +1,19 @@
+{
+  "name": "discord-modbot-mvp",
+  "version": "0.1.0",
+  "description": "Discord moderation/ticket bot + local dashboard MVP starter scaffold",
+  "main": "bot/bot.js",
+  "scripts": {
+    "start:bot": "node bot/bot.js",
+    "start:dashboard": "node dashboard/server.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "better-sqlite3": "^8.0.0",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "ejs": "^3.1.9",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5"
+  }
+}

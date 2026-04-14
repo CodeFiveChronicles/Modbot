@@ -1,0 +1,13 @@
+{
+  "name": "modbot-dashboard",
+  "version": "0.1.0",
+  "description": "Local dashboard for modbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.6"
+  }
+}
